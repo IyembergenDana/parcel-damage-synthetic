@@ -1,3 +1,4 @@
 raw/
 runs/*/model.pt
 __pycache__/
+.DS_Store
