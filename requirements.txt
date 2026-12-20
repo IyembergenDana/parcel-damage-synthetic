@@ -1,0 +1,12 @@
+# Pin exact versions from the Colab you train on:
+#   pip freeze | grep -iE "^(torch|torchvision|diffusers|transformers|accelerate|pandas|numpy|pillow|tabulate)==" > requirements.txt
+torch
+torchvision
+diffusers
+transformers
+accelerate
+pandas
+numpy
+pillow
+pillow-heif
+tabulate
