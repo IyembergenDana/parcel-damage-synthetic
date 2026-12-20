@@ -135,7 +135,10 @@ def main():
     groups = [g for g in ("handholes", "box_style") if g in runs[best][0]["test"]]
     grp_lines = []
     for g in groups:
-        for val_g in sorted(runs[best][0]["test"][g].dropna().unique()):
+        t0 = runs[best][0]["test"]
+        for val_g in sorted(t0[g].dropna().unique()):
+            if t0[t0[g] == val_g].box_id.nunique() < 3:   # too few boxes for a stable number
+                continue
             fars, recs = [], []
             for r in runs[best]:
                 sub = r["test"][r["test"][g] == val_g]

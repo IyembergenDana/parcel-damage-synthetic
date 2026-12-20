@@ -57,7 +57,7 @@ def make_mask(defect_type: str, rng: random.Random) -> Image.Image:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data")
-    ap.add_argument("--model", default="stabilityai/stable-diffusion-2-inpainting")
+    ap.add_argument("--model", default="stable-diffusion-v1-5/stable-diffusion-inpainting")
     ap.add_argument("--mult", type=int, default=3)
     ap.add_argument("--margin", type=float, default=0.2, help="extra images to replace rejected ones")
     ap.add_argument("--steps", type=int, default=30)

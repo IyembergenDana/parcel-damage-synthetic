@@ -1,0 +1,13 @@
+cond,seed,data,runs,arch,steps,bs,lr,wd,no_pretrained,name,threshold,val_recall,val_far,val_auc,n_train,n_added,train_time_s,device,gpu,torch,commit,command
+real,0,data,runs,resnet18,400,32,0.0001,0.0001,False,real_s0,0.8960359692573547,0.24,0.02857142857142857,0.8308571428571428,170,0,139.5,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond real --seed 0 --steps 400
+real,1,data,runs,resnet18,400,32,0.0001,0.0001,False,real_s1,0.7027654051780701,0.44,0.02857142857142857,0.9062857142857143,170,0,145.8,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond real --seed 1 --steps 400
+real,2,data,runs,resnet18,400,32,0.0001,0.0001,False,real_s2,0.5913428068161011,0.56,0.02857142857142857,0.896,170,0,146.7,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond real --seed 2 --steps 400
+syn1,0,data,runs,resnet18,400,32,0.0001,0.0001,False,syn1_s0,0.9771097302436829,0.24,0.02857142857142857,0.8708571428571429,240,70,146.3,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn1 --seed 0 --steps 400
+syn1,1,data,runs,resnet18,400,32,0.0001,0.0001,False,syn1_s1,0.9150992035865784,0.4,0.02857142857142857,0.8754285714285714,240,70,146.4,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn1 --seed 1 --steps 400
+syn1,2,data,runs,resnet18,400,32,0.0001,0.0001,False,syn1_s2,0.9573999047279358,0.32,0.02857142857142857,0.8697142857142857,240,70,147.1,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn1 --seed 2 --steps 400
+syn3,0,data,runs,resnet18,400,32,0.0001,0.0001,False,syn3_s0,0.9345106482505798,0.44,0.02857142857142857,0.864,380,210,148.1,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn3 --seed 0 --steps 400
+syn3,1,data,runs,resnet18,400,32,0.0001,0.0001,False,syn3_s1,0.968285083770752,0.36,0.02857142857142857,0.888,380,210,149.0,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn3 --seed 1 --steps 400
+syn3,2,data,runs,resnet18,400,32,0.0001,0.0001,False,syn3_s2,0.9624823331832886,0.28,0.02857142857142857,0.8582857142857143,380,210,150.2,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond syn3 --seed 2 --steps 400
+aug3,0,data,runs,resnet18,400,32,0.0001,0.0001,False,aug3_s0,0.7097563743591309,0.68,0.02857142857142857,0.9245714285714286,380,210,144.3,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond aug3 --seed 0 --steps 400
+aug3,1,data,runs,resnet18,400,32,0.0001,0.0001,False,aug3_s1,0.9268091320991516,0.48,0.02857142857142857,0.912,380,210,149.6,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond aug3 --seed 1 --steps 400
+aug3,2,data,runs,resnet18,400,32,0.0001,0.0001,False,aug3_s2,0.729458212852478,0.52,0.02857142857142857,0.9005714285714286,380,210,150.0,cuda,Tesla T4,2.14.1+cu130,3bcae83,python train.py --cond aug3 --seed 2 --steps 400
