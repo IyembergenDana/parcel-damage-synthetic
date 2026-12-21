@@ -18,7 +18,6 @@
 - **Damage:** a dent, tear, wet stain or crushed corner made in the damage step; it must be visible in every damaged photo.
 - **dent vs crushed_corner:** `dent` is a pressed-in area on a flat face, the edges and corners keep their shape; `crushed_corner` deforms a corner itself (the right angle is lost). If the deformation reaches a corner or is within ~5 cm of it, it is `crushed_corner`.
 - **Ambiguous:** an "intact" box that already had a small old scuff is kept intact and noted in `boxes.csv` (`note`); a box with a clearly visible old damage was excluded.
-- Examples: (add 2–3 photos with their labels here)
 
 ### Splits (no leakage)
 
@@ -62,6 +61,12 @@ Web demo with Grad-CAM: `streamlit run app.py`.
 ## Negative result
 
 Synthetic crushed corners reduced corner recall from 0.13 to 0.04. The inpainting mask is placed at an *assumed* corner of the central image region, but real box corners are often elsewhere, so many synthetic "corner" defects appear on flat faces or the background. Synthetic wet stains looked like dirt, not soaked cardboard. The hypothesis that 50% synthetic data helps was rejected: syn1 was the worst condition.
+
+## Failed attempts
+
+- SD 2 inpainting was removed from Hugging Face (401) -> switched to SD 1.5 inpainting.
+- First Colab run could not find the data folder on Drive -> cloned the repo into Drive.
+- Training was once started before generation finished (no synthetic.csv) -> reran cells in order.
 
 ## AI-use statement
 
