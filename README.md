@@ -22,7 +22,7 @@
 
 ### Splits (no leakage)
 
-Split **by box**, not by photo (`make_dataset.py`, seed 42, stratified by defect type and box style): test 13 boxes, val 6, train 17. All photos of one box, intact and damaged, are in the same split. Exact duplicate files are removed by MD5. Synthetic images are made only from intact **train** photos and are used only in training. The test set (`data/images/test`) was committed on YYYY-MM-DD before any training (commit `xxxxxxx`) and never changed.
+Split **by box**, not by photo (`make_dataset.py`, seed 42, stratified by defect type and box style): test 13 boxes, val 6, train 17. All photos of one box, intact and damaged, are in the same split. Exact duplicate files are removed by MD5. Synthetic images are made only from intact **train** photos and are used only in training. The test set (`data/images/test`) was committed before any training (commit `dd0a092`) and never changed.
 
 ## Method
 
@@ -65,4 +65,4 @@ Synthetic crushed corners reduced corner recall from 0.13 to 0.04. The inpaintin
 
 ## AI-use statement
 
-(to fill in: which parts were written with AI help and how you checked them)
+I used Claude to help with parts of the code, debugging and with editing the text. The data collection, experiments, the choice of design and the interpretation of results are my own.
