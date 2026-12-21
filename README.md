@@ -40,7 +40,7 @@ bash run_all.sh                    # every reported number
 python predict.py my_box.jpg --run runs/syn1_s0     # demo on a new photo
 ```
 
-Hardware: Colab T4 GPU. Experiment log of every run (including failed ones): `experiments.csv`. Saved predictions for every number: `runs/*/preds_{val,test}.csv`. Weights: (link).
+Hardware: Colab T4 GPU. Experiment log of every run (including failed ones): `experiments.csv`. Saved predictions for every number: `runs/*/preds_{val,test}.csv`. Weights: [(link)](https://drive.google.com/drive/folders/1g4xnq1ErrXR0wCEAR3cl6ue-w59K-pvh?usp=share_link).
 
 ## Results
 
